@@ -19,9 +19,14 @@ A simple Student Registration System developed using PHP, MySQL, HTML, CSS, and 
 
 ## Screenshots
 
-![Home](./screenshots/home.png)
+### Home Page
 
-![Database](./screenshots/database.png)
+<img src="screenshots/photo11.jpg" alt="Home Page" width="800">
+
+### Database
+
+<img src="screenshots/photo12.jpg" alt="Database" width="800">
+
 
 ## Installation
 1. Clone the repository.
